@@ -72,14 +72,10 @@ This repo shows how to apply those expressive choices without new libraries—by
 | Motion     | Default easing               | More pronounced, still minimal & accessible |
 
 ## 🗺️ Roadmap
-
- Add dark vs light expressive comparisons
-
- Add motion examples (enter/exit transitions)
-
- Adaptive layouts (phone/tablet/foldables)
-
- Theming panel to live-tune tokens (sliders)
+[ ] Add dark vs light expressive comparisons
+[ ]  Add motion examples (enter/exit transitions)
+[ ] Adaptive layouts (phone/tablet/foldables)
+[ ] Theming panel to live-tune tokens (sliders)
 
 
 ## 🤝 Contributing
