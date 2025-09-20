@@ -5,10 +5,10 @@ A hands-on playground that **implements and compares** Android **Material 3 Expr
 ---
 
 ## TL;DR
-- ✅ Built with **Jetpack Compose (Material 3)**
-- 🎭 **Expressive vs Standard**: typography, shapes, elevation, and spacing
-- 🔍 **Side-by-side screens** for quick visual comparison
-- 🧪 Small, focused examples for each component
+- Built with **Jetpack Compose (Material 3)**
+- **Expressive vs Standard**: typography, shapes, elevation, and spacing
+- **Side-by-side screens** for quick visual comparison
+- Small, focused examples for each component
 
 ---
 
